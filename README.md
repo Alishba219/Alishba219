@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**Alishba219/Alishba219** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# Hi, I'm Alishba 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+BS Chemistry Student at Government Graduate College.
+
+## Currently Learning
+- HTML
+- CSS
+- JavaScript
+- React
+- TypeScript
+- Tailwind CSS
+
+## Goals
+- Become a Web Developer
+- Build Real Projects
+- Improve Coding Skills
+
+## Connect
+GitHub: https://github.com/Alishba219

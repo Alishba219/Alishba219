@@ -14,6 +14,7 @@ BS Chemistry Student at Government Graduate College.
 - Tailwind CSS
 
 ## Goals
+AI-enabled product engineer
 - Become a Web Developer
 - Build Real Projects
 - Improve Coding Skills
